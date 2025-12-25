@@ -2,7 +2,7 @@
 
 **`.NET Software Engineer`**
 
-Me chamo Matheus Vidal, tenho 28 anos e sou carioca. Concluí minha graduação em Ciência da Computação na UERJ/ZO em 2022 e minha pós-graduação em Arquitetura de Software Distribuído na PUC Minas em 2025. Sou especializado no desenvolvimento e manutenção de APIs e integrações de sistemas, com uma sólida experiência em C#, ASP.NET Core, WCF, e outras tecnologias do ecossistema .NET. Tenho conhecimento e experiência na implementação de soluções robustas e escaláveis, satisfazendo as necessidades de diversos projetos.
+Me chamo Matheus Vidal, tenho 29 anos e sou carioca. Concluí minha graduação em Ciência da Computação na UERJ/ZO em 2022 e minha pós-graduação em Arquitetura de Software Distribuído na PUC Minas em 2025. Sou especializado no desenvolvimento e manutenção de APIs e integrações de sistemas, com uma sólida experiência em C#, ASP.NET Core, WCF, e outras tecnologias do ecossistema .NET. Tenho conhecimento e experiência na implementação de soluções robustas e escaláveis, satisfazendo as necessidades de diversos projetos.
 
 ---
 
